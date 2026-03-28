@@ -58,13 +58,6 @@ Invalid password
 
 ---
 
-## Screenshots
-
-![Output1](images/output1.png)
-![Output2](images/output2.png)
-
----
-
 ## Tech Stack
 
 - Python
